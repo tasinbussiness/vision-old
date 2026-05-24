@@ -1,0 +1,2017 @@
+{
+  "meta": {
+    "platform": "quotex",
+    "theme": "dark",
+    "pair_name": "USD/DZD (OTC)",
+    "market_display": "USD/DZD (OTC)",
+    "payout_percentage": 94,
+    "asset_category": "forex",
+    "is_otc": true,
+    "market_session": "OTC Market",
+    "timeframe": "1m",
+    "current_price": 245.15,
+    "price_step": 0.1,
+    "analysis_time_bd": "2026-05-23 23:31:03 UTC+06",
+    "analysis_time_iso": "2026-05-23T23:31:03.045647+06:00",
+    "timezone": "UTC+06 (Bangladesh)",
+    "day_of_week": "Saturday",
+    "is_weekend": true
+  },
+  "axis": {
+    "y_axis_labels": [
+      245.3,
+      245.3,
+      245.2,
+      245.2,
+      245.1,
+      245.1,
+      245.0,
+      245.0,
+      244.9
+    ],
+    "price_min_visible": 244.9,
+    "price_max_visible": 245.3
+  },
+  "candles": [
+    {
+      "index": 0,
+      "x_center": 192,
+      "open": 245.30771,
+      "high": 245.30925,
+      "low": 245.13393,
+      "close": 245.30925,
+      "color": "bullish",
+      "body_size": 0.00154,
+      "full_range": 0.17532,
+      "upper_wick": 0.0,
+      "lower_wick": 0.17378
+    },
+    {
+      "index": 1,
+      "x_center": 198,
+      "open": 245.13445,
+      "high": 245.1509,
+      "low": 245.13188,
+      "close": 245.14833,
+      "color": "bullish",
+      "body_size": 0.01388,
+      "full_range": 0.01902,
+      "upper_wick": 0.00257,
+      "lower_wick": 0.00257
+    },
+    {
+      "index": 2,
+      "x_center": 213,
+      "open": 245.15656,
+      "high": 245.34062,
+      "low": 245.14165,
+      "close": 245.3365,
+      "color": "bullish",
+      "body_size": 0.17995,
+      "full_range": 0.19897,
+      "upper_wick": 0.00411,
+      "lower_wick": 0.01491
+    },
+    {
+      "index": 3,
+      "x_center": 229,
+      "open": 245.15141,
+      "high": 245.16427,
+      "low": 245.13753,
+      "close": 245.14267,
+      "color": "bearish",
+      "body_size": 0.00874,
+      "full_range": 0.02674,
+      "upper_wick": 0.01285,
+      "lower_wick": 0.00514
+    },
+    {
+      "index": 4,
+      "x_center": 240,
+      "open": 245.14267,
+      "high": 245.15193,
+      "low": 245.13959,
+      "close": 245.15193,
+      "color": "bullish",
+      "body_size": 0.00925,
+      "full_range": 0.01234,
+      "upper_wick": 0.0,
+      "lower_wick": 0.00308
+    },
+    {
+      "index": 5,
+      "x_center": 250,
+      "open": 245.15398,
+      "high": 245.15707,
+      "low": 245.13959,
+      "close": 245.14833,
+      "color": "bearish",
+      "body_size": 0.00566,
+      "full_range": 0.01748,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.00874
+    },
+    {
+      "index": 6,
+      "x_center": 260,
+      "open": 245.14936,
+      "high": 245.15604,
+      "low": 245.13239,
+      "close": 245.13239,
+      "color": "bearish",
+      "body_size": 0.01697,
+      "full_range": 0.02365,
+      "upper_wick": 0.00668,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 7,
+      "x_center": 270,
+      "open": 245.13239,
+      "high": 245.16015,
+      "low": 245.13085,
+      "close": 245.15707,
+      "color": "bullish",
+      "body_size": 0.02468,
+      "full_range": 0.02931,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.00154
+    },
+    {
+      "index": 8,
+      "x_center": 281,
+      "open": 245.15758,
+      "high": 245.17815,
+      "low": 245.15347,
+      "close": 245.16015,
+      "color": "bullish",
+      "body_size": 0.00257,
+      "full_range": 0.02468,
+      "upper_wick": 0.01799,
+      "lower_wick": 0.00411
+    },
+    {
+      "index": 9,
+      "x_center": 291,
+      "open": 245.1617,
+      "high": 245.17301,
+      "low": 245.15758,
+      "close": 245.16632,
+      "color": "bullish",
+      "body_size": 0.00463,
+      "full_range": 0.01542,
+      "upper_wick": 0.00668,
+      "lower_wick": 0.00411
+    },
+    {
+      "index": 10,
+      "x_center": 301,
+      "open": 245.16632,
+      "high": 245.18329,
+      "low": 245.16581,
+      "close": 245.17712,
+      "color": "bullish",
+      "body_size": 0.0108,
+      "full_range": 0.01748,
+      "upper_wick": 0.00617,
+      "lower_wick": 0.00051
+    },
+    {
+      "index": 11,
+      "x_center": 312,
+      "open": 245.17763,
+      "high": 245.18895,
+      "low": 245.17044,
+      "close": 245.17815,
+      "color": "bullish",
+      "body_size": 0.00051,
+      "full_range": 0.01851,
+      "upper_wick": 0.0108,
+      "lower_wick": 0.0072
+    },
+    {
+      "index": 12,
+      "x_center": 322,
+      "open": 245.17866,
+      "high": 245.2018,
+      "low": 245.17352,
+      "close": 245.19614,
+      "color": "bullish",
+      "body_size": 0.01748,
+      "full_range": 0.02828,
+      "upper_wick": 0.00566,
+      "lower_wick": 0.00514
+    },
+    {
+      "index": 13,
+      "x_center": 332,
+      "open": 245.19614,
+      "high": 245.21105,
+      "low": 245.18123,
+      "close": 245.18175,
+      "color": "bearish",
+      "body_size": 0.0144,
+      "full_range": 0.02982,
+      "upper_wick": 0.01491,
+      "lower_wick": 0.00051
+    },
+    {
+      "index": 14,
+      "x_center": 342,
+      "open": 245.18535,
+      "high": 245.20797,
+      "low": 245.18535,
+      "close": 245.191,
+      "color": "bullish",
+      "body_size": 0.00566,
+      "full_range": 0.02262,
+      "upper_wick": 0.01697,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 15,
+      "x_center": 352,
+      "open": 245.191,
+      "high": 245.19203,
+      "low": 245.17661,
+      "close": 245.18638,
+      "color": "bearish",
+      "body_size": 0.00463,
+      "full_range": 0.01542,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.00977
+    },
+    {
+      "index": 16,
+      "x_center": 363,
+      "open": 245.19152,
+      "high": 245.21105,
+      "low": 245.18586,
+      "close": 245.20643,
+      "color": "bullish",
+      "body_size": 0.01491,
+      "full_range": 0.02519,
+      "upper_wick": 0.00463,
+      "lower_wick": 0.00566
+    },
+    {
+      "index": 17,
+      "x_center": 373,
+      "open": 245.2054,
+      "high": 245.2054,
+      "low": 245.14627,
+      "close": 245.14627,
+      "color": "bearish",
+      "body_size": 0.05913,
+      "full_range": 0.05913,
+      "upper_wick": 0.0,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 18,
+      "x_center": 383,
+      "open": 245.14576,
+      "high": 245.16015,
+      "low": 245.14473,
+      "close": 245.15039,
+      "color": "bullish",
+      "body_size": 0.00463,
+      "full_range": 0.01542,
+      "upper_wick": 0.00977,
+      "lower_wick": 0.00103
+    },
+    {
+      "index": 19,
+      "x_center": 393,
+      "open": 245.15141,
+      "high": 245.16632,
+      "low": 245.13342,
+      "close": 245.13342,
+      "color": "bearish",
+      "body_size": 0.01799,
+      "full_range": 0.0329,
+      "upper_wick": 0.01491,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 20,
+      "x_center": 404,
+      "open": 245.13342,
+      "high": 245.15296,
+      "low": 245.12674,
+      "close": 245.15039,
+      "color": "bullish",
+      "body_size": 0.01697,
+      "full_range": 0.02622,
+      "upper_wick": 0.00257,
+      "lower_wick": 0.00668
+    },
+    {
+      "index": 21,
+      "x_center": 414,
+      "open": 245.15039,
+      "high": 245.15707,
+      "low": 245.12262,
+      "close": 245.1365,
+      "color": "bearish",
+      "body_size": 0.01388,
+      "full_range": 0.03445,
+      "upper_wick": 0.00668,
+      "lower_wick": 0.01388
+    },
+    {
+      "index": 22,
+      "x_center": 424,
+      "open": 245.1365,
+      "high": 245.16118,
+      "low": 245.12879,
+      "close": 245.14216,
+      "color": "bullish",
+      "body_size": 0.00566,
+      "full_range": 0.03239,
+      "upper_wick": 0.01902,
+      "lower_wick": 0.00771
+    },
+    {
+      "index": 23,
+      "x_center": 435,
+      "open": 245.14267,
+      "high": 245.16118,
+      "low": 245.13393,
+      "close": 245.14627,
+      "color": "bullish",
+      "body_size": 0.0036,
+      "full_range": 0.02725,
+      "upper_wick": 0.01491,
+      "lower_wick": 0.00874
+    },
+    {
+      "index": 24,
+      "x_center": 445,
+      "open": 245.14524,
+      "high": 245.15039,
+      "low": 245.13856,
+      "close": 245.13856,
+      "color": "bearish",
+      "body_size": 0.00668,
+      "full_range": 0.01183,
+      "upper_wick": 0.00514,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 25,
+      "x_center": 455,
+      "open": 245.13548,
+      "high": 245.15913,
+      "low": 245.13548,
+      "close": 245.15707,
+      "color": "bullish",
+      "body_size": 0.02159,
+      "full_range": 0.02365,
+      "upper_wick": 0.00206,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 26,
+      "x_center": 465,
+      "open": 245.15707,
+      "high": 245.1653,
+      "low": 245.14473,
+      "close": 245.1545,
+      "color": "bearish",
+      "body_size": 0.00257,
+      "full_range": 0.02057,
+      "upper_wick": 0.00823,
+      "lower_wick": 0.00977
+    },
+    {
+      "index": 27,
+      "x_center": 476,
+      "open": 245.1545,
+      "high": 245.16684,
+      "low": 245.14576,
+      "close": 245.16632,
+      "color": "bullish",
+      "body_size": 0.01183,
+      "full_range": 0.02108,
+      "upper_wick": 0.00051,
+      "lower_wick": 0.00874
+    },
+    {
+      "index": 28,
+      "x_center": 486,
+      "open": 245.16632,
+      "high": 245.18226,
+      "low": 245.16067,
+      "close": 245.16375,
+      "color": "bearish",
+      "body_size": 0.00257,
+      "full_range": 0.02159,
+      "upper_wick": 0.01594,
+      "lower_wick": 0.00308
+    },
+    {
+      "index": 29,
+      "x_center": 496,
+      "open": 245.16375,
+      "high": 245.16735,
+      "low": 245.14422,
+      "close": 245.16735,
+      "color": "bullish",
+      "body_size": 0.0036,
+      "full_range": 0.02314,
+      "upper_wick": 0.0,
+      "lower_wick": 0.01954
+    },
+    {
+      "index": 30,
+      "x_center": 507,
+      "open": 245.16735,
+      "high": 245.18689,
+      "low": 245.16735,
+      "close": 245.18021,
+      "color": "bullish",
+      "body_size": 0.01285,
+      "full_range": 0.01954,
+      "upper_wick": 0.00668,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 31,
+      "x_center": 517,
+      "open": 245.17918,
+      "high": 245.18329,
+      "low": 245.15141,
+      "close": 245.16067,
+      "color": "bearish",
+      "body_size": 0.01851,
+      "full_range": 0.03188,
+      "upper_wick": 0.00411,
+      "lower_wick": 0.00925
+    },
+    {
+      "index": 32,
+      "x_center": 527,
+      "open": 245.16015,
+      "high": 245.16221,
+      "low": 245.13342,
+      "close": 245.13959,
+      "color": "bearish",
+      "body_size": 0.02057,
+      "full_range": 0.02879,
+      "upper_wick": 0.00206,
+      "lower_wick": 0.00617
+    },
+    {
+      "index": 33,
+      "x_center": 537,
+      "open": 245.13907,
+      "high": 245.14524,
+      "low": 245.13342,
+      "close": 245.13856,
+      "color": "bearish",
+      "body_size": 0.00051,
+      "full_range": 0.01183,
+      "upper_wick": 0.00617,
+      "lower_wick": 0.00514
+    },
+    {
+      "index": 34,
+      "x_center": 547,
+      "open": 245.1401,
+      "high": 245.1473,
+      "low": 245.10874,
+      "close": 245.11131,
+      "color": "bearish",
+      "body_size": 0.02879,
+      "full_range": 0.03856,
+      "upper_wick": 0.0072,
+      "lower_wick": 0.00257
+    },
+    {
+      "index": 35,
+      "x_center": 558,
+      "open": 245.11131,
+      "high": 245.11697,
+      "low": 245.08663,
+      "close": 245.08766,
+      "color": "bearish",
+      "body_size": 0.02365,
+      "full_range": 0.03033,
+      "upper_wick": 0.00566,
+      "lower_wick": 0.00103
+    },
+    {
+      "index": 36,
+      "x_center": 568,
+      "open": 245.09023,
+      "high": 245.10308,
+      "low": 245.08355,
+      "close": 245.08869,
+      "color": "bearish",
+      "body_size": 0.00154,
+      "full_range": 0.01954,
+      "upper_wick": 0.01285,
+      "lower_wick": 0.00514
+    },
+    {
+      "index": 37,
+      "x_center": 578,
+      "open": 245.08972,
+      "high": 245.1072,
+      "low": 245.07841,
+      "close": 245.1072,
+      "color": "bullish",
+      "body_size": 0.01748,
+      "full_range": 0.02879,
+      "upper_wick": 0.0,
+      "lower_wick": 0.01131
+    },
+    {
+      "index": 38,
+      "x_center": 588,
+      "open": 245.1072,
+      "high": 245.12622,
+      "low": 245.09229,
+      "close": 245.09229,
+      "color": "bearish",
+      "body_size": 0.01491,
+      "full_range": 0.03393,
+      "upper_wick": 0.01902,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 39,
+      "x_center": 599,
+      "open": 245.09229,
+      "high": 245.09692,
+      "low": 245.07738,
+      "close": 245.08252,
+      "color": "bearish",
+      "body_size": 0.00977,
+      "full_range": 0.01954,
+      "upper_wick": 0.00463,
+      "lower_wick": 0.00514
+    },
+    {
+      "index": 40,
+      "x_center": 609,
+      "open": 245.08252,
+      "high": 245.10514,
+      "low": 245.07635,
+      "close": 245.10514,
+      "color": "bullish",
+      "body_size": 0.02262,
+      "full_range": 0.02879,
+      "upper_wick": 0.0,
+      "lower_wick": 0.00617
+    },
+    {
+      "index": 41,
+      "x_center": 619,
+      "open": 245.10411,
+      "high": 245.10925,
+      "low": 245.08766,
+      "close": 245.1036,
+      "color": "bearish",
+      "body_size": 0.00051,
+      "full_range": 0.02159,
+      "upper_wick": 0.00514,
+      "lower_wick": 0.01594
+    },
+    {
+      "index": 42,
+      "x_center": 630,
+      "open": 245.10103,
+      "high": 245.12519,
+      "low": 245.08869,
+      "close": 245.09743,
+      "color": "bearish",
+      "body_size": 0.0036,
+      "full_range": 0.0365,
+      "upper_wick": 0.02416,
+      "lower_wick": 0.00874
+    },
+    {
+      "index": 43,
+      "x_center": 640,
+      "open": 245.09743,
+      "high": 245.1072,
+      "low": 245.08149,
+      "close": 245.09537,
+      "color": "bearish",
+      "body_size": 0.00206,
+      "full_range": 0.02571,
+      "upper_wick": 0.00977,
+      "lower_wick": 0.01388
+    },
+    {
+      "index": 44,
+      "x_center": 650,
+      "open": 245.09537,
+      "high": 245.13342,
+      "low": 245.07738,
+      "close": 245.13342,
+      "color": "bullish",
+      "body_size": 0.03805,
+      "full_range": 0.05604,
+      "upper_wick": 0.0,
+      "lower_wick": 0.01799
+    },
+    {
+      "index": 45,
+      "x_center": 660,
+      "open": 245.13342,
+      "high": 245.16324,
+      "low": 245.12674,
+      "close": 245.16324,
+      "color": "bullish",
+      "body_size": 0.02982,
+      "full_range": 0.0365,
+      "upper_wick": 0.0,
+      "lower_wick": 0.00668
+    },
+    {
+      "index": 46,
+      "x_center": 671,
+      "open": 245.16375,
+      "high": 245.19512,
+      "low": 245.16375,
+      "close": 245.19409,
+      "color": "bullish",
+      "body_size": 0.03033,
+      "full_range": 0.03136,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 47,
+      "x_center": 681,
+      "open": 245.19512,
+      "high": 245.20643,
+      "low": 245.17147,
+      "close": 245.18072,
+      "color": "bearish",
+      "body_size": 0.0144,
+      "full_range": 0.03496,
+      "upper_wick": 0.01131,
+      "lower_wick": 0.00925
+    },
+    {
+      "index": 48,
+      "x_center": 691,
+      "open": 245.17609,
+      "high": 245.17609,
+      "low": 245.14267,
+      "close": 245.14267,
+      "color": "bearish",
+      "body_size": 0.03342,
+      "full_range": 0.03342,
+      "upper_wick": 0.0,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 49,
+      "x_center": 701,
+      "open": 245.14422,
+      "high": 245.14936,
+      "low": 245.1365,
+      "close": 245.1365,
+      "color": "bearish",
+      "body_size": 0.00771,
+      "full_range": 0.01285,
+      "upper_wick": 0.00514,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 50,
+      "x_center": 712,
+      "open": 245.13599,
+      "high": 245.13599,
+      "low": 245.0964,
+      "close": 245.13033,
+      "color": "bearish",
+      "body_size": 0.00566,
+      "full_range": 0.03959,
+      "upper_wick": 0.0,
+      "lower_wick": 0.03393
+    },
+    {
+      "index": 51,
+      "x_center": 722,
+      "open": 245.13239,
+      "high": 245.14216,
+      "low": 245.11131,
+      "close": 245.11748,
+      "color": "bearish",
+      "body_size": 0.01491,
+      "full_range": 0.03085,
+      "upper_wick": 0.00977,
+      "lower_wick": 0.00617
+    },
+    {
+      "index": 52,
+      "x_center": 732,
+      "open": 245.11748,
+      "high": 245.14936,
+      "low": 245.11748,
+      "close": 245.14833,
+      "color": "bullish",
+      "body_size": 0.03085,
+      "full_range": 0.03188,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 53,
+      "x_center": 743,
+      "open": 245.14833,
+      "high": 245.1653,
+      "low": 245.13548,
+      "close": 245.14936,
+      "color": "bullish",
+      "body_size": 0.00103,
+      "full_range": 0.02982,
+      "upper_wick": 0.01594,
+      "lower_wick": 0.01285
+    },
+    {
+      "index": 54,
+      "x_center": 753,
+      "open": 245.15039,
+      "high": 245.15193,
+      "low": 245.13445,
+      "close": 245.14267,
+      "color": "bearish",
+      "body_size": 0.00771,
+      "full_range": 0.01748,
+      "upper_wick": 0.00154,
+      "lower_wick": 0.00823
+    },
+    {
+      "index": 55,
+      "x_center": 763,
+      "open": 245.14113,
+      "high": 245.14422,
+      "low": 245.11028,
+      "close": 245.11954,
+      "color": "bearish",
+      "body_size": 0.02159,
+      "full_range": 0.03393,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.00925
+    },
+    {
+      "index": 56,
+      "x_center": 773,
+      "open": 245.11954,
+      "high": 245.14627,
+      "low": 245.11748,
+      "close": 245.1401,
+      "color": "bullish",
+      "body_size": 0.02057,
+      "full_range": 0.02879,
+      "upper_wick": 0.00617,
+      "lower_wick": 0.00206
+    },
+    {
+      "index": 57,
+      "x_center": 784,
+      "open": 245.14165,
+      "high": 245.18123,
+      "low": 245.13753,
+      "close": 245.18021,
+      "color": "bullish",
+      "body_size": 0.03856,
+      "full_range": 0.0437,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.00411
+    },
+    {
+      "index": 58,
+      "x_center": 794,
+      "open": 245.18123,
+      "high": 245.18535,
+      "low": 245.14165,
+      "close": 245.14524,
+      "color": "bearish",
+      "body_size": 0.03599,
+      "full_range": 0.0437,
+      "upper_wick": 0.00411,
+      "lower_wick": 0.0036
+    },
+    {
+      "index": 59,
+      "x_center": 804,
+      "open": 245.14319,
+      "high": 245.15398,
+      "low": 245.12725,
+      "close": 245.13033,
+      "color": "bearish",
+      "body_size": 0.01285,
+      "full_range": 0.02674,
+      "upper_wick": 0.0108,
+      "lower_wick": 0.00308
+    },
+    {
+      "index": 60,
+      "x_center": 814,
+      "open": 245.13033,
+      "high": 245.13702,
+      "low": 245.12057,
+      "close": 245.13342,
+      "color": "bullish",
+      "body_size": 0.00308,
+      "full_range": 0.01645,
+      "upper_wick": 0.0036,
+      "lower_wick": 0.00977
+    },
+    {
+      "index": 61,
+      "x_center": 825,
+      "open": 245.13342,
+      "high": 245.13805,
+      "low": 245.10154,
+      "close": 245.11748,
+      "color": "bearish",
+      "body_size": 0.01594,
+      "full_range": 0.0365,
+      "upper_wick": 0.00463,
+      "lower_wick": 0.01594
+    },
+    {
+      "index": 62,
+      "x_center": 835,
+      "open": 245.11748,
+      "high": 245.12108,
+      "low": 245.10154,
+      "close": 245.10154,
+      "color": "bearish",
+      "body_size": 0.01594,
+      "full_range": 0.01954,
+      "upper_wick": 0.0036,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 63,
+      "x_center": 845,
+      "open": 245.10103,
+      "high": 245.10823,
+      "low": 245.08972,
+      "close": 245.08972,
+      "color": "bearish",
+      "body_size": 0.01131,
+      "full_range": 0.01851,
+      "upper_wick": 0.0072,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 64,
+      "x_center": 855,
+      "open": 245.0892,
+      "high": 245.09229,
+      "low": 245.05938,
+      "close": 245.06144,
+      "color": "bearish",
+      "body_size": 0.02776,
+      "full_range": 0.0329,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.00206
+    },
+    {
+      "index": 65,
+      "x_center": 866,
+      "open": 245.06144,
+      "high": 245.07018,
+      "low": 245.0347,
+      "close": 245.04242,
+      "color": "bearish",
+      "body_size": 0.01902,
+      "full_range": 0.03548,
+      "upper_wick": 0.00874,
+      "lower_wick": 0.00771
+    },
+    {
+      "index": 66,
+      "x_center": 876,
+      "open": 245.04242,
+      "high": 245.09692,
+      "low": 245.04139,
+      "close": 245.09332,
+      "color": "bullish",
+      "body_size": 0.0509,
+      "full_range": 0.05553,
+      "upper_wick": 0.0036,
+      "lower_wick": 0.00103
+    },
+    {
+      "index": 67,
+      "x_center": 886,
+      "open": 245.09075,
+      "high": 245.10925,
+      "low": 245.08458,
+      "close": 245.1072,
+      "color": "bullish",
+      "body_size": 0.01645,
+      "full_range": 0.02468,
+      "upper_wick": 0.00206,
+      "lower_wick": 0.00617
+    },
+    {
+      "index": 68,
+      "x_center": 896,
+      "open": 245.1072,
+      "high": 245.1072,
+      "low": 245.07635,
+      "close": 245.08663,
+      "color": "bearish",
+      "body_size": 0.02057,
+      "full_range": 0.03085,
+      "upper_wick": 0.0,
+      "lower_wick": 0.01028
+    },
+    {
+      "index": 69,
+      "x_center": 907,
+      "open": 245.08612,
+      "high": 245.09023,
+      "low": 245.06247,
+      "close": 245.06761,
+      "color": "bearish",
+      "body_size": 0.01851,
+      "full_range": 0.02776,
+      "upper_wick": 0.00411,
+      "lower_wick": 0.00514
+    },
+    {
+      "index": 70,
+      "x_center": 917,
+      "open": 245.0671,
+      "high": 245.07121,
+      "low": 245.03265,
+      "close": 245.03933,
+      "color": "bearish",
+      "body_size": 0.02776,
+      "full_range": 0.03856,
+      "upper_wick": 0.00411,
+      "lower_wick": 0.00668
+    },
+    {
+      "index": 71,
+      "x_center": 927,
+      "open": 245.03728,
+      "high": 245.04396,
+      "low": 245.01465,
+      "close": 245.01465,
+      "color": "bearish",
+      "body_size": 0.02262,
+      "full_range": 0.02931,
+      "upper_wick": 0.00668,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 72,
+      "x_center": 938,
+      "open": 245.01465,
+      "high": 245.03008,
+      "low": 245.00283,
+      "close": 245.01825,
+      "color": "bullish",
+      "body_size": 0.0036,
+      "full_range": 0.02725,
+      "upper_wick": 0.01183,
+      "lower_wick": 0.01183
+    },
+    {
+      "index": 73,
+      "x_center": 948,
+      "open": 245.01722,
+      "high": 245.01722,
+      "low": 244.99666,
+      "close": 245.01671,
+      "color": "bearish",
+      "body_size": 0.00051,
+      "full_range": 0.02057,
+      "upper_wick": 0.0,
+      "lower_wick": 0.02005
+    },
+    {
+      "index": 74,
+      "x_center": 958,
+      "open": 245.01722,
+      "high": 245.02699,
+      "low": 244.99923,
+      "close": 245.01671,
+      "color": "bearish",
+      "body_size": 0.00051,
+      "full_range": 0.02776,
+      "upper_wick": 0.00977,
+      "lower_wick": 0.01748
+    },
+    {
+      "index": 75,
+      "x_center": 968,
+      "open": 245.01979,
+      "high": 245.0419,
+      "low": 245.01774,
+      "close": 245.02699,
+      "color": "bullish",
+      "body_size": 0.0072,
+      "full_range": 0.02416,
+      "upper_wick": 0.01491,
+      "lower_wick": 0.00206
+    },
+    {
+      "index": 76,
+      "x_center": 979,
+      "open": 245.02596,
+      "high": 245.03933,
+      "low": 245.01722,
+      "close": 245.01722,
+      "color": "bearish",
+      "body_size": 0.00874,
+      "full_range": 0.02211,
+      "upper_wick": 0.01337,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 77,
+      "x_center": 989,
+      "open": 245.01774,
+      "high": 245.04396,
+      "low": 245.01671,
+      "close": 245.03933,
+      "color": "bullish",
+      "body_size": 0.02159,
+      "full_range": 0.02725,
+      "upper_wick": 0.00463,
+      "lower_wick": 0.00103
+    },
+    {
+      "index": 78,
+      "x_center": 999,
+      "open": 245.0383,
+      "high": 245.08098,
+      "low": 245.0383,
+      "close": 245.07995,
+      "color": "bullish",
+      "body_size": 0.04165,
+      "full_range": 0.04267,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 79,
+      "x_center": 1010,
+      "open": 245.08046,
+      "high": 245.10308,
+      "low": 245.07378,
+      "close": 245.08817,
+      "color": "bullish",
+      "body_size": 0.00771,
+      "full_range": 0.02931,
+      "upper_wick": 0.01491,
+      "lower_wick": 0.00668
+    },
+    {
+      "index": 80,
+      "x_center": 1020,
+      "open": 245.08817,
+      "high": 245.09126,
+      "low": 245.06555,
+      "close": 245.07326,
+      "color": "bearish",
+      "body_size": 0.01491,
+      "full_range": 0.02571,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.00771
+    },
+    {
+      "index": 81,
+      "x_center": 1030,
+      "open": 245.07172,
+      "high": 245.07892,
+      "low": 245.05681,
+      "close": 245.07532,
+      "color": "bullish",
+      "body_size": 0.0036,
+      "full_range": 0.02211,
+      "upper_wick": 0.0036,
+      "lower_wick": 0.01491
+    },
+    {
+      "index": 82,
+      "x_center": 1040,
+      "open": 245.07532,
+      "high": 245.08715,
+      "low": 245.0635,
+      "close": 245.08715,
+      "color": "bullish",
+      "body_size": 0.01183,
+      "full_range": 0.02365,
+      "upper_wick": 0.0,
+      "lower_wick": 0.01183
+    },
+    {
+      "index": 83,
+      "x_center": 1050,
+      "open": 245.08766,
+      "high": 245.12108,
+      "low": 245.0856,
+      "close": 245.12005,
+      "color": "bullish",
+      "body_size": 0.03239,
+      "full_range": 0.03548,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.00206
+    },
+    {
+      "index": 84,
+      "x_center": 1061,
+      "open": 245.12057,
+      "high": 245.12416,
+      "low": 245.10977,
+      "close": 245.12108,
+      "color": "bullish",
+      "body_size": 0.00051,
+      "full_range": 0.0144,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.0108
+    },
+    {
+      "index": 85,
+      "x_center": 1071,
+      "open": 245.12159,
+      "high": 245.16015,
+      "low": 245.12057,
+      "close": 245.14524,
+      "color": "bullish",
+      "body_size": 0.02365,
+      "full_range": 0.03959,
+      "upper_wick": 0.01491,
+      "lower_wick": 0.00103
+    },
+    {
+      "index": 86,
+      "x_center": 1081,
+      "open": 245.14576,
+      "high": 245.15398,
+      "low": 245.12674,
+      "close": 245.15398,
+      "color": "bullish",
+      "body_size": 0.00823,
+      "full_range": 0.02725,
+      "upper_wick": 0.0,
+      "lower_wick": 0.01902
+    },
+    {
+      "index": 87,
+      "x_center": 1091,
+      "open": 245.15398,
+      "high": 245.15501,
+      "low": 245.12571,
+      "close": 245.13959,
+      "color": "bearish",
+      "body_size": 0.0144,
+      "full_range": 0.02931,
+      "upper_wick": 0.00103,
+      "lower_wick": 0.01388
+    },
+    {
+      "index": 88,
+      "x_center": 1102,
+      "open": 245.13907,
+      "high": 245.15604,
+      "low": 245.11954,
+      "close": 245.11954,
+      "color": "bearish",
+      "body_size": 0.01954,
+      "full_range": 0.0365,
+      "upper_wick": 0.01697,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 89,
+      "x_center": 1112,
+      "open": 245.11851,
+      "high": 245.14216,
+      "low": 245.11748,
+      "close": 245.13136,
+      "color": "bullish",
+      "body_size": 0.01285,
+      "full_range": 0.02468,
+      "upper_wick": 0.0108,
+      "lower_wick": 0.00103
+    },
+    {
+      "index": 90,
+      "x_center": 1122,
+      "open": 245.13136,
+      "high": 245.13599,
+      "low": 245.10566,
+      "close": 245.11954,
+      "color": "bearish",
+      "body_size": 0.01183,
+      "full_range": 0.03033,
+      "upper_wick": 0.00463,
+      "lower_wick": 0.01388
+    },
+    {
+      "index": 91,
+      "x_center": 1132,
+      "open": 245.11902,
+      "high": 245.12108,
+      "low": 245.07069,
+      "close": 245.08869,
+      "color": "bearish",
+      "body_size": 0.03033,
+      "full_range": 0.05039,
+      "upper_wick": 0.00206,
+      "lower_wick": 0.01799
+    },
+    {
+      "index": 92,
+      "x_center": 1143,
+      "open": 245.08766,
+      "high": 245.10206,
+      "low": 245.08355,
+      "close": 245.09897,
+      "color": "bullish",
+      "body_size": 0.01131,
+      "full_range": 0.01851,
+      "upper_wick": 0.00308,
+      "lower_wick": 0.00411
+    },
+    {
+      "index": 93,
+      "x_center": 1153,
+      "open": 245.09846,
+      "high": 245.12931,
+      "low": 245.09743,
+      "close": 245.09743,
+      "color": "bearish",
+      "body_size": 0.00103,
+      "full_range": 0.03188,
+      "upper_wick": 0.03085,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 94,
+      "x_center": 1163,
+      "open": 245.09743,
+      "high": 245.10308,
+      "low": 245.05527,
+      "close": 245.05527,
+      "color": "bearish",
+      "body_size": 0.04216,
+      "full_range": 0.04781,
+      "upper_wick": 0.00566,
+      "lower_wick": 0.0
+    },
+    {
+      "index": 95,
+      "x_center": 1174,
+      "open": 245.0563,
+      "high": 245.0563,
+      "low": 245.04447,
+      "close": 245.04499,
+      "color": "bearish",
+      "body_size": 0.01131,
+      "full_range": 0.01183,
+      "upper_wick": 0.0,
+      "lower_wick": 0.00051
+    }
+  ],
+  "current_candle": {
+    "index": 95,
+    "x_center": 1174,
+    "open": 245.0563,
+    "high": 245.0563,
+    "low": 245.04447,
+    "close": 245.04499,
+    "color": "bearish",
+    "body_size": 0.01131,
+    "full_range": 0.01183,
+    "upper_wick": 0.0,
+    "lower_wick": 0.00051
+  },
+  "chart_structure": {
+    "trend_direction": "sideways",
+    "trend_strength": 0.12,
+    "market_type": "sideways",
+    "momentum": "strong_bearish",
+    "volatility_level": "medium"
+  },
+  "patterns": {
+    "gap_up": true,
+    "gap_down": true,
+    "doji_present": true,
+    "spike_present": true,
+    "long_wick_present": true,
+    "invalid_candles_count": 0,
+    "consecutive_bullish_max": 6,
+    "consecutive_bearish_max": 6
+  },
+  "quality": {
+    "ocr_confidence": 0.48,
+    "payout_confidence": 0.97,
+    "candle_detection_confidence": 0.85,
+    "total_candles": 96
+  },
+  "reconstruction": {
+    "pair_name": "USD/DZD (OTC)",
+    "market_display": "USD/DZD (OTC)",
+    "payout_percentage": 94,
+    "asset_category": "forex",
+    "is_otc": true,
+    "timeframe": "1m",
+    "price_step": 0.1,
+    "round_levels": [
+      245.3,
+      245.3,
+      245.2,
+      245.2,
+      245.1,
+      245.1,
+      245.0,
+      245.0,
+      244.9
+    ],
+    "candles_compact": [
+      [
+        245.30771,
+        245.30925,
+        245.13393,
+        245.30925,
+        "bullish"
+      ],
+      [
+        245.13445,
+        245.1509,
+        245.13188,
+        245.14833,
+        "bullish"
+      ],
+      [
+        245.15656,
+        245.34062,
+        245.14165,
+        245.3365,
+        "bullish"
+      ],
+      [
+        245.15141,
+        245.16427,
+        245.13753,
+        245.14267,
+        "bearish"
+      ],
+      [
+        245.14267,
+        245.15193,
+        245.13959,
+        245.15193,
+        "bullish"
+      ],
+      [
+        245.15398,
+        245.15707,
+        245.13959,
+        245.14833,
+        "bearish"
+      ],
+      [
+        245.14936,
+        245.15604,
+        245.13239,
+        245.13239,
+        "bearish"
+      ],
+      [
+        245.13239,
+        245.16015,
+        245.13085,
+        245.15707,
+        "bullish"
+      ],
+      [
+        245.15758,
+        245.17815,
+        245.15347,
+        245.16015,
+        "bullish"
+      ],
+      [
+        245.1617,
+        245.17301,
+        245.15758,
+        245.16632,
+        "bullish"
+      ],
+      [
+        245.16632,
+        245.18329,
+        245.16581,
+        245.17712,
+        "bullish"
+      ],
+      [
+        245.17763,
+        245.18895,
+        245.17044,
+        245.17815,
+        "bullish"
+      ],
+      [
+        245.17866,
+        245.2018,
+        245.17352,
+        245.19614,
+        "bullish"
+      ],
+      [
+        245.19614,
+        245.21105,
+        245.18123,
+        245.18175,
+        "bearish"
+      ],
+      [
+        245.18535,
+        245.20797,
+        245.18535,
+        245.191,
+        "bullish"
+      ],
+      [
+        245.191,
+        245.19203,
+        245.17661,
+        245.18638,
+        "bearish"
+      ],
+      [
+        245.19152,
+        245.21105,
+        245.18586,
+        245.20643,
+        "bullish"
+      ],
+      [
+        245.2054,
+        245.2054,
+        245.14627,
+        245.14627,
+        "bearish"
+      ],
+      [
+        245.14576,
+        245.16015,
+        245.14473,
+        245.15039,
+        "bullish"
+      ],
+      [
+        245.15141,
+        245.16632,
+        245.13342,
+        245.13342,
+        "bearish"
+      ],
+      [
+        245.13342,
+        245.15296,
+        245.12674,
+        245.15039,
+        "bullish"
+      ],
+      [
+        245.15039,
+        245.15707,
+        245.12262,
+        245.1365,
+        "bearish"
+      ],
+      [
+        245.1365,
+        245.16118,
+        245.12879,
+        245.14216,
+        "bullish"
+      ],
+      [
+        245.14267,
+        245.16118,
+        245.13393,
+        245.14627,
+        "bullish"
+      ],
+      [
+        245.14524,
+        245.15039,
+        245.13856,
+        245.13856,
+        "bearish"
+      ],
+      [
+        245.13548,
+        245.15913,
+        245.13548,
+        245.15707,
+        "bullish"
+      ],
+      [
+        245.15707,
+        245.1653,
+        245.14473,
+        245.1545,
+        "bearish"
+      ],
+      [
+        245.1545,
+        245.16684,
+        245.14576,
+        245.16632,
+        "bullish"
+      ],
+      [
+        245.16632,
+        245.18226,
+        245.16067,
+        245.16375,
+        "bearish"
+      ],
+      [
+        245.16375,
+        245.16735,
+        245.14422,
+        245.16735,
+        "bullish"
+      ],
+      [
+        245.16735,
+        245.18689,
+        245.16735,
+        245.18021,
+        "bullish"
+      ],
+      [
+        245.17918,
+        245.18329,
+        245.15141,
+        245.16067,
+        "bearish"
+      ],
+      [
+        245.16015,
+        245.16221,
+        245.13342,
+        245.13959,
+        "bearish"
+      ],
+      [
+        245.13907,
+        245.14524,
+        245.13342,
+        245.13856,
+        "bearish"
+      ],
+      [
+        245.1401,
+        245.1473,
+        245.10874,
+        245.11131,
+        "bearish"
+      ],
+      [
+        245.11131,
+        245.11697,
+        245.08663,
+        245.08766,
+        "bearish"
+      ],
+      [
+        245.09023,
+        245.10308,
+        245.08355,
+        245.08869,
+        "bearish"
+      ],
+      [
+        245.08972,
+        245.1072,
+        245.07841,
+        245.1072,
+        "bullish"
+      ],
+      [
+        245.1072,
+        245.12622,
+        245.09229,
+        245.09229,
+        "bearish"
+      ],
+      [
+        245.09229,
+        245.09692,
+        245.07738,
+        245.08252,
+        "bearish"
+      ],
+      [
+        245.08252,
+        245.10514,
+        245.07635,
+        245.10514,
+        "bullish"
+      ],
+      [
+        245.10411,
+        245.10925,
+        245.08766,
+        245.1036,
+        "bearish"
+      ],
+      [
+        245.10103,
+        245.12519,
+        245.08869,
+        245.09743,
+        "bearish"
+      ],
+      [
+        245.09743,
+        245.1072,
+        245.08149,
+        245.09537,
+        "bearish"
+      ],
+      [
+        245.09537,
+        245.13342,
+        245.07738,
+        245.13342,
+        "bullish"
+      ],
+      [
+        245.13342,
+        245.16324,
+        245.12674,
+        245.16324,
+        "bullish"
+      ],
+      [
+        245.16375,
+        245.19512,
+        245.16375,
+        245.19409,
+        "bullish"
+      ],
+      [
+        245.19512,
+        245.20643,
+        245.17147,
+        245.18072,
+        "bearish"
+      ],
+      [
+        245.17609,
+        245.17609,
+        245.14267,
+        245.14267,
+        "bearish"
+      ],
+      [
+        245.14422,
+        245.14936,
+        245.1365,
+        245.1365,
+        "bearish"
+      ],
+      [
+        245.13599,
+        245.13599,
+        245.0964,
+        245.13033,
+        "bearish"
+      ],
+      [
+        245.13239,
+        245.14216,
+        245.11131,
+        245.11748,
+        "bearish"
+      ],
+      [
+        245.11748,
+        245.14936,
+        245.11748,
+        245.14833,
+        "bullish"
+      ],
+      [
+        245.14833,
+        245.1653,
+        245.13548,
+        245.14936,
+        "bullish"
+      ],
+      [
+        245.15039,
+        245.15193,
+        245.13445,
+        245.14267,
+        "bearish"
+      ],
+      [
+        245.14113,
+        245.14422,
+        245.11028,
+        245.11954,
+        "bearish"
+      ],
+      [
+        245.11954,
+        245.14627,
+        245.11748,
+        245.1401,
+        "bullish"
+      ],
+      [
+        245.14165,
+        245.18123,
+        245.13753,
+        245.18021,
+        "bullish"
+      ],
+      [
+        245.18123,
+        245.18535,
+        245.14165,
+        245.14524,
+        "bearish"
+      ],
+      [
+        245.14319,
+        245.15398,
+        245.12725,
+        245.13033,
+        "bearish"
+      ],
+      [
+        245.13033,
+        245.13702,
+        245.12057,
+        245.13342,
+        "bullish"
+      ],
+      [
+        245.13342,
+        245.13805,
+        245.10154,
+        245.11748,
+        "bearish"
+      ],
+      [
+        245.11748,
+        245.12108,
+        245.10154,
+        245.10154,
+        "bearish"
+      ],
+      [
+        245.10103,
+        245.10823,
+        245.08972,
+        245.08972,
+        "bearish"
+      ],
+      [
+        245.0892,
+        245.09229,
+        245.05938,
+        245.06144,
+        "bearish"
+      ],
+      [
+        245.06144,
+        245.07018,
+        245.0347,
+        245.04242,
+        "bearish"
+      ],
+      [
+        245.04242,
+        245.09692,
+        245.04139,
+        245.09332,
+        "bullish"
+      ],
+      [
+        245.09075,
+        245.10925,
+        245.08458,
+        245.1072,
+        "bullish"
+      ],
+      [
+        245.1072,
+        245.1072,
+        245.07635,
+        245.08663,
+        "bearish"
+      ],
+      [
+        245.08612,
+        245.09023,
+        245.06247,
+        245.06761,
+        "bearish"
+      ],
+      [
+        245.0671,
+        245.07121,
+        245.03265,
+        245.03933,
+        "bearish"
+      ],
+      [
+        245.03728,
+        245.04396,
+        245.01465,
+        245.01465,
+        "bearish"
+      ],
+      [
+        245.01465,
+        245.03008,
+        245.00283,
+        245.01825,
+        "bullish"
+      ],
+      [
+        245.01722,
+        245.01722,
+        244.99666,
+        245.01671,
+        "bearish"
+      ],
+      [
+        245.01722,
+        245.02699,
+        244.99923,
+        245.01671,
+        "bearish"
+      ],
+      [
+        245.01979,
+        245.0419,
+        245.01774,
+        245.02699,
+        "bullish"
+      ],
+      [
+        245.02596,
+        245.03933,
+        245.01722,
+        245.01722,
+        "bearish"
+      ],
+      [
+        245.01774,
+        245.04396,
+        245.01671,
+        245.03933,
+        "bullish"
+      ],
+      [
+        245.0383,
+        245.08098,
+        245.0383,
+        245.07995,
+        "bullish"
+      ],
+      [
+        245.08046,
+        245.10308,
+        245.07378,
+        245.08817,
+        "bullish"
+      ],
+      [
+        245.08817,
+        245.09126,
+        245.06555,
+        245.07326,
+        "bearish"
+      ],
+      [
+        245.07172,
+        245.07892,
+        245.05681,
+        245.07532,
+        "bullish"
+      ],
+      [
+        245.07532,
+        245.08715,
+        245.0635,
+        245.08715,
+        "bullish"
+      ],
+      [
+        245.08766,
+        245.12108,
+        245.0856,
+        245.12005,
+        "bullish"
+      ],
+      [
+        245.12057,
+        245.12416,
+        245.10977,
+        245.12108,
+        "bullish"
+      ],
+      [
+        245.12159,
+        245.16015,
+        245.12057,
+        245.14524,
+        "bullish"
+      ],
+      [
+        245.14576,
+        245.15398,
+        245.12674,
+        245.15398,
+        "bullish"
+      ],
+      [
+        245.15398,
+        245.15501,
+        245.12571,
+        245.13959,
+        "bearish"
+      ],
+      [
+        245.13907,
+        245.15604,
+        245.11954,
+        245.11954,
+        "bearish"
+      ],
+      [
+        245.11851,
+        245.14216,
+        245.11748,
+        245.13136,
+        "bullish"
+      ],
+      [
+        245.13136,
+        245.13599,
+        245.10566,
+        245.11954,
+        "bearish"
+      ],
+      [
+        245.11902,
+        245.12108,
+        245.07069,
+        245.08869,
+        "bearish"
+      ],
+      [
+        245.08766,
+        245.10206,
+        245.08355,
+        245.09897,
+        "bullish"
+      ],
+      [
+        245.09846,
+        245.12931,
+        245.09743,
+        245.09743,
+        "bearish"
+      ],
+      [
+        245.09743,
+        245.10308,
+        245.05527,
+        245.05527,
+        "bearish"
+      ],
+      [
+        245.0563,
+        245.0563,
+        245.04447,
+        245.04499,
+        "bearish"
+      ]
+    ],
+    "current_price": 245.15,
+    "analysis_time_bd": "2026-05-23 23:31:03 UTC+06"
+  }
+}
